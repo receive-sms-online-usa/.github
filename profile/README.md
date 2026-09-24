@@ -1,16 +1,16 @@
-## [Receive SMS Online USA](https://freereceivesms.top/) – Temporary US Numbers for Instant SMS
+## [Receive SMS Online USA](https://otpdrop.com/) – Temporary US Numbers for Instant SMS
 
-**[Receive SMS Online USA](https://freereceivesms.top/)** is a convenient online service that lets you receive text messages using temporary phone numbers from the United States. It works directly in your browser and helps you stay anonymous when signing up on websites or receiving verification codes.
+**[Receive SMS Online USA](https://otpdrop.com/)** is a convenient online service that lets you receive text messages using temporary phone numbers from the United States. It works directly in your browser and helps you stay anonymous when signing up on websites or receiving verification codes.
 
 No SIM cards, no apps, and no personal phone number required.
 
 
-[![button](https://github.com/user-attachments/assets/73ef5dcc-a1a9-4b96-9413-ca99a4777bd0)](https://freereceivesms.top/)
+[![button](https://github.com/user-attachments/assets/73ef5dcc-a1a9-4b96-9413-ca99a4777bd0)](https://otpdrop.com/)
 
 
 ## How Receive SMS Online USA Works
 
-Our **[receive SMS online USA](https://freereceivesms.top/)** service provides virtual US phone numbers that are ready to use instantly. Once you select a number, all incoming SMS messages are displayed online in real time.
+Our **[receive SMS online USA](https://otpdrop.com/)** service provides virtual US phone numbers that are ready to use instantly. Once you select a number, all incoming SMS messages are displayed online in real time.
 
 This allows you to complete registrations, confirmations, and verifications without using your real mobile number.
 
